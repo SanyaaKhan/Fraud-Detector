@@ -125,4 +125,4 @@ Python · pandas · NumPy · scikit-learn (Isolation Forest, Gradient Boosting, 
 
 ## Team
 
-**Masala Techii:** Honi Arora, Owes Mehboob, Sanya Khan
+**Masala Techii:** Sanya Khan, Honi Arora, Owes Mehboob
