@@ -2,7 +2,7 @@
 
 A multi-agent pipeline that flags fraudulent financial transactions. It combines transaction data, user behaviour, location data and the text of SMS and email messages. Built for the Reply Mirror Challenge, where the team **ranked 2nd globally among university teams**.
 
-I worked on this with my teammates Honi Arora ([Honi05](https://github.com/Honi05)) and Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)) as team Masala Techii. This is my copy of the team repository; the original is [Honi05/Fraud-Detector](https://github.com/Honi05/Fraud-Detector). We used AI coding assistants while building it.
+I worked on this with my teammates Honi Arora and Owes Mehboob as team Masala Techii. We used AI coding assistants while building it.
 
 The system mixes three kinds of evidence:
 
