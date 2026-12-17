@@ -2,6 +2,8 @@
 
 A multi-agent pipeline that flags fraudulent financial transactions. It combines transaction data, user behaviour, location data and the text of SMS and email messages. Built for the Reply Mirror Challenge, where the team **ranked 2nd globally among university teams**.
 
+I worked on this with my teammates Honi Arora ([Honi05](https://github.com/Honi05)) and Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)) as team Masala Techii. This is my copy of the team repository; the original is [Honi05/Fraud-Detector](https://github.com/Honi05/Fraud-Detector). We used AI coding assistants while building it.
+
 The system mixes three kinds of evidence:
 
 - **Unsupervised anomaly detection** (Isolation Forest) on engineered transaction features
@@ -56,7 +58,7 @@ The system mixes three kinds of evidence:
 **Requirements:** Python 3.10+ and an [OpenRouter](https://openrouter.ai) API key.
 
 ```bash
-git clone https://github.com/Honi05/Fraud-Detector.git
+git clone https://github.com/SanyaaKhan/Fraud-Detector.git
 cd Fraud-Detector
 pip install -r requirements.txt
 export OPENROUTER_API_KEY="sk-or-v1-..."     # Windows PowerShell: $env:OPENROUTER_API_KEY="..."
@@ -123,4 +125,4 @@ Python · pandas · NumPy · scikit-learn (Isolation Forest, Gradient Boosting, 
 
 ## Team
 
-**Masala Techii:** Honi Arora, Owais Mehboob, Sanya Khan
+**Masala Techii:** Honi Arora, Owes Mehboob, Sanya Khan
